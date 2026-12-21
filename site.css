@@ -354,7 +354,7 @@ section[id] { scroll-margin-top: 92px; }
 .hero-tracks { display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 0; color: var(--gold); font-size: .95rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
 .hero-tracks span[aria-hidden] { color: var(--cream-faint); }
 .hero-visual { min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 18px; }
-.card-stack { position: relative; width: min(360px, 86vw); height: 398px; }
+.card-stack { position: relative; width: min(360px, 86vw); min-height: 398px; height: auto; display: flex; justify-content: center; padding: 34px 0 24px; }
 .stack-card { position: absolute; border-radius: 22px; }
 .stack-card-back {
   width: 250px;
@@ -376,8 +376,9 @@ section[id] { scroll-margin-top: 92px; }
 .stack-card-one { top: 26px; left: 22px; background: linear-gradient(155deg, #503a2c, #2c211a); transform: rotate(-12deg); }
 .stack-card-two { top: 38px; right: 18px; background: linear-gradient(155deg, #a55f43, #7f432d); transform: rotate(11deg); color: #fff1df; }
 .stack-card-front {
-  left: 50%;
-  top: 34px;
+  position: relative;
+  left: auto;
+  top: auto;
   width: min(310px, 78vw);
   min-height: 330px;
   padding: 20px 22px 18px;
@@ -387,7 +388,7 @@ section[id] { scroll-margin-top: 92px; }
   color: var(--ink);
   border: 1px solid rgba(165, 95, 67, .28);
   box-shadow: 0 34px 68px -28px rgba(0, 0, 0, .86);
-  transform: translateX(-50%) rotate(-2.5deg);
+  transform: rotate(-2.5deg);
 }
 .stack-card-front::before { content: ''; position: absolute; inset: 9px; border-radius: 15px; border: 1px solid rgba(165, 95, 67, .22); pointer-events: none; }
 .stack-card-front::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; border-radius: 22px 22px 0 0; background: linear-gradient(90deg, var(--terra), transparent 86%); }
@@ -680,7 +681,7 @@ section[id] { scroll-margin-top: 92px; }
   .hero-title { font-size: clamp(3.6rem, 20vw, 5rem); }
   .hero-actions .btn { width: 100%; }
   .hero-facts { grid-template-columns: 1fr; gap: 10px; }
-  .card-stack { height: 368px; }
+  .card-stack { min-height: 368px; height: auto; }
   .stack-card-back { width: 210px; height: 290px; }
   .stack-card-front { min-height: 300px; padding: 17px 18px 15px; }
   .stack-card-question { font-size: 1.45rem; }
