@@ -748,11 +748,37 @@ section[id] { scroll-margin-top: 92px; }
 .builder-note .paper-label { margin-bottom: 5px; }
 .builder-note p { margin: 0; color: var(--ink-soft); font-size: .95rem; line-height: 1.62; }
 .builder-note .builder-quote { margin-top: 8px; color: var(--clay); font-family: var(--serif); font-size: 1.06rem; font-style: italic; line-height: 1.4; }
-.honesty-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
-.honesty-card { padding: 18px 20px; border-radius: 20px; }
-.honesty-card::before { inset: 8px; border-radius: 14px; }
-.honesty-card h3 { margin: 0 0 6px; font-size: 1.16rem; }
-.honesty-card p { margin: 0; font-size: .95rem; line-height: 1.6; }
+.data-note {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 14px 16px;
+  margin-top: 16px;
+  padding: 16px 20px;
+  border-radius: 18px;
+  border: 1px solid rgba(226, 180, 117, .26);
+  background: linear-gradient(135deg, rgba(226, 180, 117, .09) 0%, rgba(20, 14, 11, .72) 70%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .04);
+}
+.data-note-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(226, 180, 117, .32);
+  background: rgba(226, 180, 117, .1);
+  color: var(--gold);
+}
+.data-note-icon .icon { width: 19px; height: 19px; }
+.data-note-copy { min-width: 0; }
+.data-note h3 { margin: 0 0 4px; font-family: var(--serif); font-weight: 400; font-size: 1.28rem; line-height: 1.2; color: var(--cream); }
+.data-note p { margin: 0; max-width: 72ch; color: var(--cream-soft); font-size: .95rem; line-height: 1.65; }
+@media (max-width: 620px) {
+  .data-note { grid-template-columns: 1fr; gap: 10px; padding: 15px 16px; }
+  .data-note-icon { width: 36px; height: 36px; }
+}
 
 /* Alinhamento dos cards do catálogo: cabeçalho, tempo, título, descrição, tags e rodapé */
 .games-grid { column-gap: 14px; row-gap: 14px; }
@@ -776,7 +802,6 @@ section[id] { scroll-margin-top: 92px; }
   .conflict-card.is-wide { grid-column: auto; }
   .plain-list.is-columns { grid-template-columns: 1fr; }
   .ai-role-flow { grid-template-columns: 1fr; }
-  .honesty-grid { grid-template-columns: 1fr; }
   .practice-foot { grid-template-columns: 1fr; }
 }
 
