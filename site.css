@@ -570,10 +570,6 @@ section[id] { scroll-margin-top: 92px; }
 .guide-photo figcaption { margin-top: 10px; color: var(--cream-faint); font-size: .95rem; line-height: 1.5; }
 .guide-copy p { margin: 0 0 16px; color: var(--cream-soft); font-size: .97rem; line-height: 1.74; }
 .guide-copy p strong { color: var(--cream); font-weight: 600; }
-.guide-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; margin: 22px 0 22px; padding: 0; list-style: none; }
-.guide-facts li { padding: 12px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 3px; }
-.guide-facts strong { color: var(--gold); font-size: .95rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
-.guide-facts span { color: var(--cream-soft); font-size: .95rem; line-height: 1.55; }
 .guide-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
 /* Seção 07 — FAQ */
@@ -666,7 +662,6 @@ section[id] { scroll-margin-top: 92px; }
   .safety-grid { grid-template-columns: 1fr; }
   .guide-grid { grid-template-columns: 1fr; }
   .guide-photo { max-width: 280px; }
-  .guide-facts { grid-template-columns: 1fr; }
   .decks-grid { grid-template-columns: minmax(0, 1fr); }
   .deck-card.is-base { grid-column: auto; }
   .footer-inner { grid-template-columns: 1fr; }
