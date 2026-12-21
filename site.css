@@ -829,3 +829,59 @@ dialog.tally-dialog::backdrop { background: rgba(12, 9, 8, .8); backdrop-filter:
   .site-header { gap: 8px; padding-inline: 14px; }
   .hero-title { font-size: clamp(2.8rem, 17vw, 5rem); }
 }
+
+
+/* Valor, agendamento e preço em destaque (21/12/2026) */
+.hero-price {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(226, 180, 117, .36);
+  background: rgba(34, 25, 20, .72);
+  color: var(--cream-soft);
+  font-size: .95rem;
+  line-height: 1.45;
+}
+.hero-price strong { color: var(--cream); font-family: var(--serif); font-size: 1.35rem; font-weight: 500; letter-spacing: -.01em; }
+.hero-price span { display: block; color: var(--gold); font-size: .95rem; font-weight: 600; }
+.booking-section .section-head { margin-bottom: 26px; }
+.booking-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 20px; align-items: stretch; }
+.price-card, .booking-card {
+  position: relative;
+  min-width: 0;
+  padding: clamp(24px, 3vw, 34px);
+  border-radius: 26px;
+  border: 1px solid rgba(42, 33, 28, .14);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 26px 60px -32px rgba(0, 0, 0, .65), inset 0 1px 0 rgba(255, 255, 255, .6);
+}
+.price-card { display: flex; flex-direction: column; background: linear-gradient(165deg, #fbf4e8 0%, #f1e3d0 100%); }
+.price-kicker { margin: 0 0 8px; color: var(--clay); font-size: .95rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.price-value { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 8px; margin: 0 0 10px; color: var(--ink); line-height: 1; }
+.price-currency { color: var(--clay); font-family: var(--sans); font-size: 1.15rem; font-weight: 700; }
+.price-value strong { font-family: var(--serif); font-size: clamp(3rem, 6vw, 4.2rem); font-weight: 480; letter-spacing: -.04em; }
+.price-unit { color: var(--ink-soft); font-size: .95rem; font-weight: 600; }
+.price-flag { display: inline-flex; width: fit-content; margin: 0 0 14px; padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(143, 79, 54, .3); background: rgba(143, 79, 54, .08); color: var(--clay); font-size: .95rem; font-weight: 700; }
+.price-desc { margin: 0 0 14px; color: var(--ink-soft); font-size: .95rem; line-height: 1.6; }
+.price-list { display: flex; flex-direction: column; gap: 7px; margin: 0 0 20px; padding: 0; list-style: none; color: var(--ink-soft); font-size: .95rem; line-height: 1.45; }
+.price-list li { display: flex; align-items: flex-start; gap: 8px; }
+.price-list li::before { content: '✓'; flex: none; color: var(--clay); font-weight: 700; }
+.price-cta { margin-top: auto; width: 100%; justify-content: center; }
+.price-note { margin: 10px 0 0; color: var(--ink-soft); font-size: .95rem; line-height: 1.45; }
+.booking-card { display: flex; flex-direction: column; }
+.booking-card .paper-label { margin-bottom: 8px; }
+.booking-title { margin: 0 0 16px; font-family: var(--serif); font-size: clamp(1.8rem, 3vw, 2.4rem); font-weight: 400; line-height: 1.08; letter-spacing: -.02em; }
+.booking-steps { display: flex; flex-direction: column; gap: 14px; margin: 0 0 22px; padding: 0; list-style: none; }
+.booking-steps li { display: flex; align-items: flex-start; gap: 12px; }
+.booking-step-num { display: grid; place-items: center; flex: none; width: 30px; height: 30px; margin-top: 2px; border-radius: 50%; border: 1px solid rgba(143, 79, 54, .3); background: rgba(255, 246, 234, .8); color: var(--clay); font-family: var(--serif); font-size: 1rem; font-weight: 600; }
+.booking-steps strong { display: block; margin-bottom: 2px; color: var(--ink); font-size: .95rem; font-weight: 700; }
+.booking-steps p { margin: 0; color: var(--ink-soft); font-size: .95rem; line-height: 1.5; }
+.booking-actions { margin-top: auto; }
+.booking-actions .btn { width: 100%; justify-content: center; }
+.booking-note { margin: 10px 0 0; color: var(--ink-soft); font-size: .95rem; line-height: 1.45; text-align: center; }
+@media (max-width: 820px) {
+  .booking-grid { grid-template-columns: minmax(0, 1fr); }
+}

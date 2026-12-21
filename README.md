@@ -1,5 +1,7 @@
 # Desdobra — página pública
 
+Atualizado em 2026-12-21 14:45 -03. Preço simbólico destacado: R$ 80 por sessão de 50 minutos, por tempo limitado; agendamento em três passos com Tally em modal.
+
 Landing page em pt-BR para potenciais clientes de Cali: individual terapêutico, grupo terapêutico e grupo prático.
 
 - **Página:** https://calionauta.github.io/desdobra/
