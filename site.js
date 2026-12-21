@@ -20,14 +20,19 @@ function icon(id) {
   return `<svg class="icon" aria-hidden="true"><use href="#i-${esc(id)}"/></svg>`;
 }
 
+function shortDuration(value) {
+  return String(value || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
+}
+
 function renderGames() {
   const grid = document.getElementById('gamesGrid');
   if (!grid) return;
   grid.innerHTML = SITE_GAMES.map((game) => `<article class="game-card reveal" data-modes="${esc(game.modes.join(' '))}">
     <div class="game-head">
       <span class="game-icon">${icon(game.icon)}</span>
-      <span class="game-meta"><span class="game-category">${esc(game.category)}</span><span>${esc(game.duration)}</span></span>
+      <span class="game-category">${esc(game.category)}</span>
     </div>
+    <p class="game-duration">${esc(shortDuration(game.duration))}</p>
     <h3>${esc(game.title)}</h3>
     <p class="game-desc">${esc(game.description)}</p>
     <div class="mode-chips">${game.modes.map(modeChip).join('')}</div>
