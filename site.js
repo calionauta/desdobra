@@ -121,7 +121,7 @@ function initNav() {
     setOpen(false);
   });
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 860) setOpen(false);
+    if (window.innerWidth > 1180) setOpen(false);
   });
 }
 
@@ -140,6 +140,41 @@ function initReveal() {
     }
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
   for (const item of items) observer.observe(item);
+}
+
+function initTallyModal() {
+  const dialog = document.getElementById('tallyModal');
+  const frame = document.getElementById('tallyFrame');
+  if (!dialog || !frame || typeof dialog.showModal !== 'function') return;
+  let loaded = false;
+  let lastTrigger = null;
+  function openDialog(trigger) {
+    lastTrigger = trigger || null;
+    if (!loaded) {
+      frame.src = frame.dataset.src || '';
+      loaded = true;
+    }
+    if (!dialog.open) dialog.showModal();
+    root.classList.add('tally-open');
+  }
+  document.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) return;
+    const trigger = event.target.closest('a[data-tally-modal]');
+    if (trigger) {
+      event.preventDefault();
+      openDialog(trigger);
+      return;
+    }
+    if (event.target.closest('[data-tally-close]')) dialog.close();
+  });
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => {
+    root.classList.remove('tally-open');
+    if (lastTrigger && document.contains(lastTrigger)) lastTrigger.focus({ preventScroll: true });
+    lastTrigger = null;
+  });
 }
 
 function initMotes() {
@@ -165,5 +200,6 @@ renderGames();
 renderDecks();
 initFilters();
 initNav();
+initTallyModal();
 initMotes();
 initReveal();

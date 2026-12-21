@@ -236,7 +236,7 @@ export const SITE_DECKS = [
   {
     "slug": "problema-compartilhado",
     "title": "Problema Compartilhado",
-    "subtitle": "Externalizar o que atravessa o grupo e descobrir estratégias em comum",
+    "subtitle": "Externalizar o que atravessa o cliente e sua roda convidada e descobrir estratégias em comum",
     "category": "Grupo",
     "icon": "people",
     "role": "extra",
@@ -246,7 +246,7 @@ export const SITE_DECKS = [
     "required": [
       "therapeutic-group"
     ],
-    "when": "Um problema parece pertencer a uma pessoa, mas aflige e envolve várias pessoas do grupo, e o grupo quer entender como ele age em cada um e o que já faz para enfraquecê-lo."
+    "when": "Um cliente atendido e pessoas da vida dele, impactadas pelo mesmo problema, querem entender como ele age em cada um e o que já fazem para enfraquecê-lo."
   },
   {
     "slug": "reconquistando-a-vida-do-trauma",
