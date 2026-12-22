@@ -54,7 +54,7 @@ function renderDecks() {
   grid.innerHTML = SITE_DECKS.map((deck) => {
     const badges = [];
     if (deck.role === 'default') badges.push('<span class="deck-badge">Base · sempre ativo</span>');
-    if (deck.required.includes('therapeutic-group')) badges.push('<span class="deck-badge is-required">Obrigatório no grupo terapêutico</span>');
+    if (deck.required.includes('therapeutic-group')) badges.push('<span class="deck-badge is-required">Obrigatório em família e amigos</span>');
     return `<article class="deck-card reveal${deck.role === 'default' ? ' is-base' : ''}">
       <span class="deck-icon">${icon(deck.icon)}</span>
       <div class="deck-body">
