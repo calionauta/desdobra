@@ -179,7 +179,7 @@ export const SITE_GAMES = [
 export const SITE_DECKS = [
   {
     "slug": "desdobra",
-    "title": "Desdobra",
+    "title": "Dobras",
     "subtitle": "Princípios e perguntas da mesa principal",
     "category": "Base",
     "icon": "leaf",
