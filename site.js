@@ -121,7 +121,7 @@ function initNav() {
     setOpen(false);
   });
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 1360) setOpen(false);
+    if (window.innerWidth > 1400) setOpen(false);
   });
 }
 

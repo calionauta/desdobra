@@ -400,6 +400,7 @@ section[id] { scroll-margin-top: 92px; }
 
 /* Seção 01 — princípios */
 .principles-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.experiment-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
 .principle-card { min-height: 230px; display: flex; flex-direction: column; }
 .card-icon { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; margin-bottom: 16px; border-radius: 50%; border: 1px solid rgba(143, 79, 54, .24); background: rgba(143, 79, 54, .08); color: var(--clay); }
 .card-icon .icon { width: 21px; height: 21px; }
@@ -627,7 +628,7 @@ section[id] { scroll-margin-top: 92px; }
   .session-card { position: static; }
 }
 
-@media (max-width: 1360px) {
+@media (max-width: 1400px) {
   .site-nav {
     display: none;
     position: absolute;
@@ -675,7 +676,7 @@ section[id] { scroll-margin-top: 92px; }
   .stack-card-back { width: 210px; height: 290px; }
   .stack-card-front { min-height: 260px; padding: 24px 22px; }
   .stack-card-question { font-size: 1.5rem; }
-  .principles-grid, .lenses-grid, .stage-grid { grid-template-columns: 1fr; }
+  .principles-grid, .lenses-grid, .stage-grid, .experiment-grid { grid-template-columns: 1fr; }
   .games-grid { grid-template-columns: minmax(0, 1fr); }
   .game-card { min-height: 0; }
   .section-title { font-size: clamp(2rem, 9vw, 2.7rem); }
