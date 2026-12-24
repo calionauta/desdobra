@@ -3,7 +3,8 @@
 export const MODE_LABELS = {
   "individual": "Individual",
   "therapeutic-group": "Família e amigos",
-  "practical-group": "Equipes e comunidades"
+  "practical-group": "Equipes e comunidades",
+  "workshop": "Workshop — mesas em paralelo"
 };
 
 export const SITE_GAMES = [
@@ -15,8 +16,10 @@ export const SITE_GAMES = [
     "icon": "map",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
+    "workshopFit": "self-serve",
     "duration": "No seu tempo — funciona em paradas curtas ou jornada completa",
     "when": "O cliente descreve o problema como algo exterior que chega e atrapalha, e já teve tempo de contar como ele age.",
     "takeHome": "Ficha do Visitante, Ficha de Trilhas Ocultas e um Certificado de Mapeamento."
@@ -29,8 +32,10 @@ export const SITE_GAMES = [
     "icon": "people",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
+    "workshopFit": "self-serve",
     "duration": "Cerca de 20 a 30 minutos",
     "when": "Aparecem cobranças de \"ter que ser normal\", comparações, normas sociais ou expectativas de outros.",
     "takeHome": "Certificado Oficial de Fuga do Fracasso e Questionamento da Normalidade."
@@ -43,8 +48,10 @@ export const SITE_GAMES = [
     "icon": "arrow",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
+    "workshopFit": "self-serve",
     "duration": "Cerca de 25 a 40 minutos",
     "when": "A fala fala de trajetória, mudanças ao longo do tempo, marcos e próximos passos.",
     "takeHome": "Mapa Ilustrado da Minha Travessia com Kit de Sustentação e Plano de Vento Contra."
@@ -57,8 +64,10 @@ export const SITE_GAMES = [
     "icon": "breach",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
+    "workshopFit": "self-serve",
     "duration": "No seu ritmo, com pausas livres",
     "when": "O próprio cliente traz formas de se proteger e sobreviver a uma experiência difícil; nunca sugerir por conta própria.",
     "takeHome": "Carta para Si Mesmo (pronta para dobrar/imprimir) e Livro de Saberes de Sobrevivência."
@@ -71,8 +80,10 @@ export const SITE_GAMES = [
     "icon": "leaf",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
+    "workshopFit": "self-serve",
     "duration": "Cerca de 20 a 35 minutos",
     "when": "Aparecem sonhos, esperança e o que protege o que importa, mesmo em dias difíceis.",
     "takeHome": "Cartaz ilustrado do Meu Guarda-Chuva da Vida com seu recado para dias de chuva."
@@ -85,8 +96,10 @@ export const SITE_GAMES = [
     "icon": "spark",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
+    "workshopFit": "self-serve",
     "duration": "Cerca de 20 a 30 minutos",
     "when": "A pessoa sente que a história do problema tenta isolá-la em uma única perspectiva e quer notar o que escapa dela — pessoas, práticas, lugares, saberes e sentidos que sustentam a história preferida.",
     "takeHome": "Mapa de Cenários Vivos com pequenas cenas seguras para experimentar."
@@ -99,22 +112,26 @@ export const SITE_GAMES = [
     "icon": "leaf",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
+    "workshopFit": "self-serve",
     "duration": "Cerca de 20 a 35 minutos",
     "when": "A fala mostra o que sustenta a rotina, apoios concretos, pessoas e hábitos do dia a dia.",
     "takeHome": "Guia de Expedição da Semana com sua rampa, rota reserva e data calma para olhar de volta."
   },
   {
     "slug": "medite",
-    "title": "Medite — Caminhos Narrativos de Ações",
+    "title": "MEDIT-E — Caminhos Narrativos de Ações",
     "description": "Tirar do papel um projeto que faz sentido para a sua vida, lidando com medo, dificuldade, incerteza e tédio.",
     "category": "Ação",
     "icon": "feather",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
+    "workshopFit": "self-serve",
     "duration": "Cerca de 20 a 35 minutos",
     "when": "Há um projeto parado ou um desejo de agir, junto de medo, incerteza, tédio ou dificuldade.",
     "takeHome": "Roteiro do Meu Capítulo com primeiro parágrafo, rampa e permissão para mudar o final."
@@ -127,8 +144,10 @@ export const SITE_GAMES = [
     "icon": "people",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
+    "workshopFit": "self-serve",
     "duration": "Versão breve (20 min) ou cerimônia completa (até 1h20)",
     "when": "Aparece o desejo de contar a história para outros, ser ouvido ou ver o que ela transforma.",
     "takeHome": "Livro de Ecos da Cerimônia com os selos e metáforas oferecidos à sua história."
@@ -141,8 +160,10 @@ export const SITE_GAMES = [
     "icon": "leaf",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
+    "workshopFit": "self-serve",
     "duration": "Cerca de 25 a 45 minutos (ou em dois encontros calmos)",
     "when": "Aparecem raízes, história, pertencimento e identidade contados pelo próprio cliente.",
     "takeHome": "Cartaz Ilustrado da Minha Árvore da Vida com raízes, forças, frutos e registro de resistência."
@@ -155,8 +176,10 @@ export const SITE_GAMES = [
     "icon": "people",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
+    "workshopFit": "self-serve",
     "duration": "No seu tempo — funciona em paradas curtas ou encontro completo",
     "when": "Quando a pessoa traz uma luta, causa ou movimento que importa — e vontade de ver sua história dentro de uma herança maior de resistência.",
     "takeHome": "Um registro da Linha do Tempo Dupla com as suas sementes de fogo, a história social do tema e o que você quer levar adiante."
@@ -170,9 +193,24 @@ export const SITE_GAMES = [
     "modes": [
       "practical-group"
     ],
+    "workshopFit": "group-only",
     "duration": "Cerca de 60 a 90 minutos (tabuleiro completo da Bússola Coletiva; o baralho homônimo é uma condução por cartas com IA, independente)",
     "when": "Um grupo, time ou comunidade precisa enfrentar um desafio comum, sustentar divergências reais e chegar a propostas práticas e uma rota experimental, sem forçar consenso.",
     "takeHome": "Declaração de Sabedoria (Parte A – Acordos Ativos e Parte B – Matriz de Divergências Mantidas) e ata completa em Markdown, prontas para copiar, baixar ou imprimir."
+  },
+  {
+    "slug": "historias-em-comum",
+    "title": "Histórias em Comum",
+    "description": "Contar histórias reais, agrupar padrões e lacunas e pactuar um experimento pequeno para ter mais histórias que o grupo deseja e menos as que não deseja.",
+    "category": "Equipes e comunidades",
+    "icon": "people",
+    "modes": [
+      "practical-group"
+    ],
+    "workshopFit": "group-only",
+    "duration": "Entre 90 minutos, com 5 a 8 pessoas e uma facilitadora.",
+    "when": "Use com um grupo de 5 a 8 pessoas que querem olhar experiências reais de um tema comum e sair com um experimento pequeno para testar.",
+    "takeHome": "Uma declaração com as histórias reveladas, os padrões e lacunas que o grupo reconheceu, os experimentos escolhidos e as divergências mantidas, para revisar em 1 a 2 semanas."
   }
 ];
 
@@ -187,9 +225,11 @@ export const SITE_DECKS = [
     "modes": [
       "individual",
       "therapeutic-group",
-      "practical-group"
+      "practical-group",
+      "workshop"
     ],
     "required": [],
+    "workshopFit": "ai-per-card",
     "when": "Sempre. É a mesa principal do Desdobra e vale para todas as trilhas."
   },
   {
@@ -203,6 +243,7 @@ export const SITE_DECKS = [
       "practical-group"
     ],
     "required": [],
+    "workshopFit": "group-only",
     "when": "Um grupo, time ou comunidade precisa enfrentar um desafio comum e chegar a propostas práticas, sem forçar consenso e sem transformar divergências em inimizade."
   },
   {
@@ -214,9 +255,11 @@ export const SITE_DECKS = [
     "role": "extra",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
     "required": [],
+    "workshopFit": "ai-per-card",
     "when": "O cliente está em luto recente ou antigo, sente falta de alguém que morreu, fala de solidão depois da perda ou sente que o luto tomou conta da vida."
   },
   {
@@ -228,9 +271,11 @@ export const SITE_DECKS = [
     "role": "extra",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
     "required": [],
+    "workshopFit": "ai-per-card",
     "when": "O cliente fala de alguém que morreu, de uma perda, de memória que muda ou de algo que deseja deixar para as próximas pessoas."
   },
   {
@@ -246,6 +291,7 @@ export const SITE_DECKS = [
     "required": [
       "therapeutic-group"
     ],
+    "workshopFit": "group-only",
     "when": "Um cliente atendido e pessoas da vida dele, impactadas pelo mesmo problema, querem entender como ele age em cada um e o que já fazem para enfraquecê-lo."
   },
   {
@@ -257,9 +303,11 @@ export const SITE_DECKS = [
     "role": "extra",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
     "required": [],
+    "workshopFit": "ai-per-card",
     "when": "Somente quando o próprio cliente traz uma experiência difícil que viveu e fala de como se protegeu ou sobreviveu. Nunca sugerir por conta própria; nunca em pausa de risco."
   },
   {
@@ -271,9 +319,11 @@ export const SITE_DECKS = [
     "role": "extra",
     "modes": [
       "individual",
-      "therapeutic-group"
+      "therapeutic-group",
+      "workshop"
     ],
     "required": [],
+    "workshopFit": "ai-per-card",
     "when": "O cliente se sente só ou desconectado de pessoas importantes, ou quando aparecem pessoas que ajudaram a formar quem ele é e o que ele valoriza."
   }
 ];
